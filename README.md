@@ -40,7 +40,7 @@ npm install -D @hookform/devtools
 
 [Yup](https://zod.dev/)
 
-[Material UI](https://mui.com/material-ui/getting-started/)
+[React Material UI](https://mui.com/material-ui/getting-started/)
 
 ## Learn More
 
