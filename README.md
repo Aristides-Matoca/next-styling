@@ -24,6 +24,16 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 [Tailwind CSS](https://tailwindcss.com/docs/installation/using-vite)
 
+### Tailwind CSS - Curso Repositorio
+
+[Tailwind.css curso](https://github.com/tiagomatosweb/curso-gratuito-tailwindcss)
+
+### Tailwind CSS - Customizing Configuration
+
+```bash
+npx tailwindcss init
+```
+
 ## React Hook Form Documentation
 
 [React Hook Form](https://react-hook-form.com/get-started)
@@ -43,6 +53,12 @@ npm install -D @hookform/devtools
 ## React Material UI Documentation
 
 [React Material UI](https://mui.com/material-ui/getting-started/)
+
+### React Material UI - Icons-material
+
+```bash
+npm install @mui/icons-material
+```
 
 ## Learn More
 
