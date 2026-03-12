@@ -24,9 +24,9 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 [Tailwind CSS](https://tailwindcss.com/docs/installation/using-vite)
 
-### Tailwind CSS - Curso Repositorio
+### Tailwind CSS - Repository
 
-[Tailwind.css curso](https://github.com/tiagomatosweb/curso-gratuito-tailwindcss)
+[Curso de Tailwind.css](https://github.com/tiagomatosweb/curso-gratuito-tailwindcss)
 
 ### Tailwind CSS - Customizing Configuration
 
@@ -37,6 +37,10 @@ npx tailwindcss init
 ## React Hook Form Documentation
 
 [React Hook Form](https://react-hook-form.com/get-started)
+
+### React Hook Form - Repository
+
+[React Hook Form Tutorials](https://github.com/gopinav/React-Hook-Form-Tutorials/tree/main/rhf-demo)
 
 ### React Hook Form - DevTools Visualization
 
@@ -50,14 +54,52 @@ npm install -D @hookform/devtools
 
 [Yup](https://zod.dev/)
 
+[Material UI](https://mui.com/material-ui/getting-started/)
+
 ## React Material UI Documentation
 
 [React Material UI](https://mui.com/material-ui/getting-started/)
+
+### React Material UI - Repository
+
+[React MUI Tutorials](https://github.com/gopinav/React-MUI-Tutorials/blob/master/react-mui-demo)
 
 ### React Material UI - Icons-material
 
 ```bash
 npm install @mui/icons-material
+```
+
+### React Material UI - Loading Button e Timeline
+
+```bash
+npm install @mui/lab 
+```
+
+### React Material UI - DateTime Picker
+
+```bash
+npm install date-fns @date-io/date-fns
+```
+
+```bash
+npm install @mui/x-date-pickers
+```
+
+### React Material UI - DateRange Picker
+
+```bash
+npm install @mui/x-date-pickers-pro @mui/x-license-pro
+```
+
+### React Material UI - DateRange Picker: Configurar a licença de trial
+
+Adicione esta linha antes de renderizar qualquer componente (no seu App.tsx ou index.tsx):
+```bash
+import { LicenseInfo } from '@mui/x-license-pro';
+
+// Licença de trial gratuita por 30 dias
+LicenseInfo.setLicenseKey('TRIAL');
 ```
 
 ## Learn More
