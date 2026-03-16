@@ -41,41 +41,41 @@ export default function MUIPage() {
     return (
         <div className="bg-white text-black w-screen h-screen flex items-center flex-col space-y-5">
             {/*<MuiTypography/>*/}
-            {/*<MuiButton />} */}
-            {/*<MuiTextField />} */}
-            {/*<MuiSelect /> */}
-            {/*<MuiRadioButton /> */}
-            {/*<MuiCheckbox /> */}
-            {/*<MuiSwitch />*/}
-            {/*<MuiRating />} */}
-            {/*<MuiAutocomplete/>*/}
-            {/*<MuiLayout/>*/}
-            {/*<MuiCard />*/}
-            {/*<MuiAccordion />*/}
-            {/*<MuiImageList />*/}
+            {/* <MuiButton /> */}
+            {/* <MuiTextField /> */}
+            {/* <MuiSelect /> */}
+            {/* <MuiRadioButton /> */}
+            {/* <MuiCheckbox /> */}
+            {/* <MuiSwitch /> */}
+            {/* <MuiRating /> */}
+            {/* <MuiAutocomplete/> */}
+            {/* <MuiLayout/> */}
+            {/* <MuiCard /> */}
+            {/* <MuiAccordion /> */}
+            {/* <MuiImageList /> */}
             <MuiNavbar />
-            {/*<MuiLink />*/}
-            {/*<MuiBreadcrumbs />*/}
-            {/*<MuiDrawer />*/}
-            {/*<MuiSpeedDial />*/}
-            {/*<MuiBottomNavigation />*/}
-            {/*<MuiAvatar />*/}
-            {/*<MuiBadge />*/}
-            {/*<MuiList />*/}
-            {/*<MuiChip />*/}
-            {/*<MuiTooltip />*/}
-            {/*<MuiTable />*/}
-            {/*<MuiAlert />*/}
-            {/*<MuiSnackbar />*/}
-            {/*<MuiDialog/>*/}
-            {/*<MuiProgress />*/}
-            {/*<MuiSkeleton/>*/}
-            {/*<MuiLoadingButton />*/}
-            {/*<MuiDateTimePicker/>*/}
-            {/*<MuiTabs />*/}
-            {/*<MuiTimeline/>*/}
-            {/*<MuiMasonry/>*/}
-            {<MuiCustomTheme/>}
+            {/* <MuiLink /> */}
+            {/* <MuiBreadcrumbs /> */}
+            {/* <MuiDrawer /> */}
+            {/* <MuiSpeedDial /> */}
+            {/* <MuiBottomNavigation /> */}
+            {/* <MuiAvatar /> */}
+            {/* <MuiBadge /> */}
+            {/* <MuiList /> */}
+            {/* <MuiChip /> */}
+            {/* <MuiTooltip /> */}
+            {/* <MuiTable /> */}
+            {/* <MuiAlert /> */}
+            {/* <MuiSnackbar /> */}
+            {/* <MuiDialog/> */}
+            {/* <MuiProgress /> */}
+            {/* <MuiSkeleton/> */}
+            {/* <MuiLoadingButton /> */}
+            {/* <MuiDateTimePicker/> */}
+            {/* <MuiTabs /> */}
+            {/* <MuiTimeline/> */}
+            {/* <MuiMasonry/> */}
+            <MuiCustomTheme/>
         </div>
     )
 }
